@@ -6,7 +6,7 @@
 [![Multi-DB](https://img.shields.io/badge/Databases-SQL%20Server%20%7C%20PostgreSQL%20%7C%20MySQL%20%7C%20Oracle%20%7C%20SQLite-2563EB)](#multi-engine-database-intelligence)
 [![Multi-LLM](https://img.shields.io/badge/LLM-Gemini%20%7C%20OpenAI%20%7C%20Ollama%20%7C%20LM%20Studio-7C3AED)](#decoupled-multi-provider-llm--local-privacy)
 [![Bilingual](https://img.shields.io/badge/UI-English%20(LTR)%20%2F%20Arabic%20(RTL)-10B981)](#bilingual-dashboard--native-desktop-app)
-[![License: MIT](https://img.shields.io/badge/License-MIT-slate)](./LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue)](./LICENSE)
 
 Orvio AI is a self-hosted autonomous enterprise agent that connects directly to live ERP/business databases, discovers schemas automatically, answers complex operational and financial questions in natural language, communicates over **WhatsApp**, **Telegram**, and **Real-Time Voice**, executes scheduled monitoring workflows, and renders interactive KPI dashboards, charts, PDFs, and Excel reports.
 
@@ -118,7 +118,7 @@ flowchart TD
 ├── PRD.md                    # Product Requirements Document
 ├── README.md                 # Project overview & setup guide
 ├── run_orvio.bat             # Windows launcher script
-└── LICENSE                   # MIT License
+└── LICENSE                   # GNU AGPL-3.0 License
 ```
 
 ---
@@ -187,4 +187,4 @@ go test -count=1 ./internal/...
 
 ## License
 
-Released under the [MIT License](./LICENSE).
+Released under the [GNU Affero General Public License v3.0 (AGPL-3.0)](./LICENSE).
