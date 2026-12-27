@@ -1,0 +1,62 @@
+# Binaries and Executables
+/hermes
+/hermes.exe
+/hermes_debug.exe
+/hermes_new.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Desktop Package Artifacts & Local Bundles
+HermesDesktop.zip
+HermesDesktop/internal/
+HermesDesktop/ffmpeg.exe
+mcp/
+
+# Local Databases and Storage (Sensitive user data, chats, bcrypt hashes, sessions)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+hermes_data.db
+hermes_whatsapp.db
+
+# Log Files
+*.log
+hermes.log
+hermes_err.log
+
+# Exported User Reports
+exports/
+*.pdf
+*.xlsx
+*.xls
+*.csv
+
+# Scratch and Temporary Scripts
+scratch/
+temp/
+tmp/
+*.tmp
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
