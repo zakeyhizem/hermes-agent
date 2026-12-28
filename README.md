@@ -7,6 +7,7 @@
 [![Multi-LLM](https://img.shields.io/badge/LLM-Gemini%20%7C%20OpenAI%20%7C%20Ollama%20%7C%20LM%20Studio-7C3AED)](#decoupled-multi-provider-llm--local-privacy)
 [![Bilingual](https://img.shields.io/badge/UI-English%20(LTR)%20%2F%20Arabic%20(RTL)-10B981)](#bilingual-dashboard--native-desktop-app)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue)](./LICENSE)
+[![Commercial License](https://img.shields.io/badge/Commercial%20License-Available-0EA5E9)](#license--commercial-support)
 
 Orvio AI is a self-hosted autonomous enterprise agent that connects directly to live ERP/business databases, discovers schemas automatically, answers complex operational and financial questions in natural language, communicates over **WhatsApp**, **Telegram**, and **Real-Time Voice**, executes scheduled monitoring workflows, and renders interactive KPI dashboards, charts, PDFs, and Excel reports.
 
@@ -185,6 +186,18 @@ go test -count=1 ./internal/...
 
 ---
 
-## License
+## License & Commercial Support
 
-Released under the [GNU Affero General Public License v3.0 (AGPL-3.0)](./LICENSE).
+### Open-Source License (Free)
+Orvio AI is **free and open source**, released under the [GNU Affero General Public License v3.0 (AGPL-3.0)](./LICENSE). You are free to use, study, modify, and self-host it under the terms of the AGPL-3.0 license.
+
+### Commercial Licensing & Enterprise Services
+For organizations that need options beyond the AGPL-3.0 terms, commercial licensing and professional services are available:
+- **Commercial / Dual Licensing:** Use Orvio AI inside proprietary, closed-source, or white-label products without AGPL-3.0 copyleft obligations.
+- **Deployment & Integration:** On-premise or private-cloud installation, ERP/database onboarding, security hardening, and WhatsApp/Telegram channel setup.
+- **Custom Workflows & Support:** Tailored AI agents, custom reporting pipelines, training, and dedicated enterprise support.
+
+### Contact
+For commercial licensing, deployment, or enterprise support inquiries, please reach out directly:
+- **Email:** [zakemq@gmail.com](mailto:zakemq@gmail.com)
+- **GitHub:** [@zakeyhizem](https://github.com/zakeyhizem)
